@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result Summary</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f5f7ff;
+        padding: 20px;
+      }
+
+      .main {
+        width: 600px;
+        background: white;
+        border-radius: 25px;
+        display: flex;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      /* LEFT SIDE */
+
+      .left {
+        flex: 1;
+        background: linear-gradient(to bottom, #6d4aff, #312ce6);
+        color: white;
+        padding: 35px 30px;
+        text-align: center;
+        border-radius: 25px;
+      }
+
+      .left h3 {
+        color: #d7d2ff;
+        margin-bottom: 30px;
+        font-size: 22px;
+      }
+
+      .circle {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto;
+        border-radius: 50%;
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.25),
+          rgba(255, 255, 255, 0.05)
+        );
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .score {
+        font-size: 72px;
+        font-weight: bold;
+      }
+
+      .of {
+        color: #c7c2ff;
+        font-size: 18px;
+      }
+
+      .conclusion {
+        margin-top: 30px;
+      }
+
+      .conclusion h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+
+      .conclusion p {
+        color: #d7d2ff;
+        line-height: 1.5;
+        font-size: 18px;
+      }
+
+      /* RIGHT SIDE */
+
+      .right {
+        flex: 1;
+        padding: 35px 30px;
+      }
+
+      .right h2 {
+        margin-bottom: 25px;
+        color: #222;
+      }
+
+      .item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border-radius: 12px;
+        margin-bottom: 18px;
+        font-weight: bold;
+      }
+
+      .reaction {
+        background: #fff6f5;
+        color: #ff5b5b;
+      }
+
+      .memory {
+        background: #fffbea;
+        color: #f3c623;
+      }
+
+      .verbal {
+        background: #eefcf6;
+        color: #21c98f;
+      }
+
+      .visual {
+        background: #f3f3ff;
+        color: #3b49df;
+      }
+
+      .marks {
+        color: #222;
+      }
+
+      .marks span {
+        color: gray;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 16px;
+        border: none;
+        border-radius: 30px;
+        background: rgb(49, 44, 234);
+        color: white;
+        font-size: 18px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background-color: rgb(28, 26, 138);
+      }
+
+      .btn:focus {
+        outline-style: none;
+      }
+
+      footer {
+        position: fixed;
+        bottom: 10px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      footer a {
+        text-decoration: none;
+        color: #312ce6;
+        font-weight: bold;
+      }
+
+      /* MOBILE VIEW */
+
+      @media (max-width: 650px) {
+        .main {
+          width: 300px;
+          flex-direction: column;
+        }
+
+        .left {
+          border-radius: 0 0 25px 25px;
+        }
+
+        .circle {
+          width: 150px;
+          height: 150px;
+        }
+
+        .score {
+          font-size: 60px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="main">
+      <!-- LEFT SECTION -->
+
+      <div class="left">
+        <h3>Your Result</h3>
+
+        <div class="circle">
+          <div class="score">76</div>
+          <div class="of">of 100</div>
+        </div>
+
+        <div class="conclusion">
+          <h2>Great</h2>
+
+          <p>
+            you scored higher than 65% of the people who have taken these tests
+          </p>
+        </div>
+      </div>
+
+      <!-- RIGHT SECTION -->
+
+      <div class="right">
+        <h2>Summary</h2>
+
+        <div class="item reaction">
+          <p>⚡ Reaction</p>
+          <p class="marks">80 <span>/ 100</span></p>
+        </div>
+
+        <div class="item memory">
+          <p>🧠 Memory</p>
+          <p class="marks">92 <span>/ 100</span></p>
+        </div>
+
+        <div class="item verbal">
+          <p>💬 Verbal</p>
+          <p class="marks">61 <span>/ 100</span></p>
+        </div>
+
+        <div class="item visual">
+          <p>👁 Visual</p>
+          <p class="marks">72 <span>/ 100</span></p>
+        </div>
+
+        <button class="btn">Continue</button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+      Challenge by
+      <a href="https://www.crio.do/" target="_blank"><u>CrioDo</u></a>
+      Coded by
+      <a href="https://github.com/Nandini-Mars/score-summary" target="_blank"
+        ><u>Nandini</u></a
+      >
+    </footer>
+  </body>
+</html>
